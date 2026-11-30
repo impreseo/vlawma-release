@@ -19,7 +19,7 @@
 
 ---
 
-> **Alpha Release Notice:** This is an early Alpha build of **Vlawma** for volunteer testing. Only verified real-time core workspaces are unlocked, while secondary or in-progress modules are locked behind **Coming Soon**. Please export backups before testing critical data.
+> **Alpha Release Notice:** This is an early Alpha build of **Vlawma** for volunteer testing. Verified real-time core workspaces are unlocked, while secondary or in-progress modules remain visible in the sidebar with a lock icon (`🔒`) and open a **Coming Soon** screen. Please export backups before testing critical data.
 
 ---
 
