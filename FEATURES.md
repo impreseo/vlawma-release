@@ -1,10 +1,10 @@
-# VLAWMA Alpha Feature Matrix (`v0.1.0-alpha.1`)
+# VLAWMA Alpha Feature Matrix (`v0.1.0-alpha.3`)
 
-This list matches the exact feature gates enforced in the Alpha application (`src/services/modules/registry.ts`).
+Only verified, real-time, core workspaces are unlocked in Alpha (`src/services/modules/registry.ts`). All secondary or in-progress modules are locked behind **Coming Soon**.
 
 ---
 
-## Available in Alpha (READY)
+## Unlocked in Alpha (READY — Core Real-Time)
 
 - **Home:** Command Center, Quick Capture, Daily Briefing, Focus Sessions, Global Search.
 - **Chat:** Multi-turn streaming (Ollama, llama.cpp, BYOK cloud providers), image attachments, Edit/Regenerate, Stop/Cancel, SQLite persistence.
@@ -16,11 +16,9 @@ This list matches the exact feature gates enforced in the Alpha application (`sr
 - **Agents:** Agent definitions, workspace tool registry, approval-gated execution loop, execution history.
 - **Knowledge:** PDF/DOCX/text ingestion, SHA-256 deduplication, local chunking & RAG retrieval.
 - **Memory:** Persistent facts, scopes, usage logs, privacy controls.
-- **Prompt Studio:** Versioned prompt templates, `{{variable}}` interpolation, Send to Chat.
 - **Mission Control:** Checkpointed multi-step missions (`model_inference`, `tool_step`, `agent_step`, `automation_step`, `synthesize_output`), pause/resume/cancel, approvals.
 - **Automations:** Visual DAG workflow editor, validation, scheduler, folder-watch, and app-event triggers.
 - **Activity:** Token usage analytics, local-calendar engagement heatmap, event timeline, benchmarks.
-- **Integrations:** Outbound integrations (GitHub, Discord, Telegram, Custom API) with SSRF/approval guards.
 - **System Monitor:** Real host CPU, RAM, GPU, storage, and operational logs.
 - **Notifications:** Workspace alerts and event history.
 - **Security Center:** Security policy toggles and audit ledger.
@@ -28,31 +26,24 @@ This list matches the exact feature gates enforced in the Alpha application (`sr
 
 ---
 
-## Available with Limitations (LIMITED)
+## Disabled by Default (Opt-In Limited)
 
-- **Browser & Research:** Requires native desktop runtime for WebView2/outbound fetch; subject to SSRF/redirect protections.
-- **Developer Center:** Requires native desktop runtime for contained PowerShell terminal, Git status/ops, and GitHub API calls.
-- **Toolchains:** Host PATH compiler/runtime detection (desktop-only).
-- **Marketplace:** Discovery-only catalog (Hugging Face GGUF + native toolchains); no direct plugin installer.
-- **Extension Studio:** Manifest/bundle management UI.
-- **Model Router (`Model Intelligence`):** Policy routing and evaluation UI; depends on configured local/cloud models.
-- **Task Center:** Read-only unified monitor of agent executions and downloads.
-- **Voice Studio:** Opt-in only; depends on physical audio hardware and local/browser speech endpoints.
-- **Skills:** Local skill management and manifest parsing; remote discovery requires network access.
+- **Voice Studio:** Disabled by default; opt-in only for users with physical microphone hardware and speech endpoints.
 
 ---
 
-## Coming Soon (Gated in Alpha)
+## Locked (Coming Soon in Alpha)
 
-- **Multimodal Studio:** Locked behind Coming Soon gate.
-- **Experiment Lab:** Locked behind Coming Soon gate.
-- **Custom Space:** Locked behind Coming Soon gate.
-- **Inbound Webhook Listener:** Unavailable in standalone Alpha build.
-
----
-
-## Disabled / Removed from Alpha Navigation
-
-- Legacy/orphaned combined hub components not wired into Alpha navigation.
-- Non-functional Settings toggles (external telemetry and companion IPC pairing) are locked to prevent misleading state.
-
+- **Browser & Research**
+- **Developer Center**
+- **Toolchains**
+- **Integrations & Inbound Webhook Listener**
+- **Marketplace**
+- **Extension Studio**
+- **Model Router**
+- **Task Center**
+- **Prompt Studio**
+- **Skills**
+- **Multimodal Studio**
+- **Experiment Lab**
+- **Custom Space**
