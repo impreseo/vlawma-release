@@ -2,10 +2,10 @@
   <img src="branding/tsp-bradn.png" alt="Vlawma Logo" width="120" />
 </p>
 
-<h1 align="center">Vlawma — Windows Alpha (<code>v0.1.0-alpha.4</code>)</h1>
+<h1 align="center">Vlawma — Windows Alpha (<code>v0.1.0-alpha.5</code>)</h1>
 
 <p align="center">
-  <a href="https://github.com/impreseo/vlawma-release/releases/tag/v0.1.0-alpha.4"><img src="https://img.shields.io/badge/Release-v0.1.0--alpha.4-FF6B2C.svg" alt="Alpha Release" /></a>
+  <a href="https://github.com/impreseo/vlawma-release/releases/tag/v0.1.0-alpha.5"><img src="https://img.shields.io/badge/Release-v0.1.0--alpha.5-FF6B2C.svg" alt="Alpha Release" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Architecture-Local--First-10B981.svg" alt="Local-First" />
   <img src="https://img.shields.io/badge/Telemetry-Zero%20External-111827.svg" alt="Zero External Telemetry" />

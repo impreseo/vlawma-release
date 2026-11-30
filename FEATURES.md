@@ -1,6 +1,6 @@
-# Vlawma Alpha Feature Matrix (`v0.1.0-alpha.4`)
+# Vlawma Alpha Feature Matrix (`v0.1.0-alpha.5`)
 
-Only verified, real-time, core workspaces are unlocked in Alpha (`src/services/modules/registry.ts`). All secondary or in-progress modules are locked behind **Coming Soon**.
+Only verified, real-time, core workspaces are unlocked in Alpha (`src/services/modules/registry.ts`). Locked **Coming Soon** modules remain visible in the sidebar with a lock icon (`🔒`) and open the Coming Soon screen when clicked.
 
 ---
 

@@ -1,2 +1,2 @@
-﻿20536502111b83560ce37dd0ab67f909ee3d041618e7c8460b51047ed091dec2  installer/Vlawma_0.1.0_x64-setup.exe
-54b8e5ecc6c73767f0168c8438adf9b94a9fe90fa6570ed068dfbd184b9f6f66  installer/Vlawma_0.1.0_x64_en-US.msi
+﻿f81b5beb14d91de76faf7fa299d9510f64c3d8f078bee3c5cfe6fb10095e8fe0  installer/Vlawma_0.1.0_x64-setup.exe
+86328ce6d30cc323769db9db4db51dc2eb9ce20f99e50b11a278b14ce90466ec  installer/Vlawma_0.1.0_x64_en-US.msi

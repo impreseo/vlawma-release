@@ -1,6 +1,6 @@
-# Vlawma Release Notes — `v0.1.0-alpha.4`
+# Vlawma Release Notes — `v0.1.0-alpha.5`
 
-- **Release Version:** `0.1.0-alpha.4` (`0.1.0`)
+- **Release Version:** `0.1.0-alpha.5` (`0.1.0`)
 - **Release Date:** 2026-11-30
 - **Platform:** Windows x64 (Tauri 2 + Rust + WebView2 + React 19 + SQLite WAL)
 
@@ -16,7 +16,9 @@
 
 ---
 
-## Alpha `v0.1.0-alpha.4` Improvements
+## Alpha `v0.1.0-alpha.5` Improvements
+
+- **Visible Locked Sidebar Items (`Coming Soon`):** All `Coming Soon` modules remain visible in the sidebar with a lock icon (`🔒`) and open the **Coming Soon** screen when clicked instead of being hidden.
 
 - **Focused Core-Only Alpha Lock:** Locked `Providers`, `Agents`, `Knowledge`, `Mission Control`, `Automations`, `Security Center`, `Browser & Research`, `Developer Center`, `Toolchains`, `Integrations`, `Marketplace`, `Extension Studio`, `Model Router`, `Task Center`, `Prompt Studio`, `Skills`, `Multimodal Studio`, `Experiment Lab`, and `Custom Space` behind **Coming Soon**.
 - **No Console Window Flashes:** Applied `CREATE_NO_WINDOW` across all Windows helper/probe processes.
