@@ -1,59 +1,81 @@
-# VLAWMA — Windows Alpha (`v0.1.0-alpha.1`)
+<p align="center">
+  <img src="branding/tsp-bradn.png" alt="VLAWMA Logo" width="120" />
+</p>
 
-**VLAWMA** is a private, local-first Windows desktop AI workspace combining local model inference, BYOK cloud provider connections, project-scoped knowledge/RAG, agents, automations, autonomous missions, and developer tooling.
+<h1 align="center">VLAWMA — Windows Alpha (<code>v0.1.0-alpha.1</code>)</h1>
 
-> **Alpha Notice:** This is an early Alpha release intended for volunteer testing. Core local workflows are functional, while several secondary modules are marked **Limited** or **Coming Soon**. Do not rely on Alpha builds as your sole copy of critical data without exporting backups.
+<p align="center">
+  <a href="https://github.com/impreseo/vlawma-release/releases/tag/v0.1.0-alpha.1"><img src="https://img.shields.io/badge/Release-v0.1.0--alpha.1-FF6B2C.svg" alt="Alpha Release" /></a>
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D4.svg" alt="Windows x64" />
+  <img src="https://img.shields.io/badge/Architecture-Local--First-10B981.svg" alt="Local-First" />
+  <img src="https://img.shields.io/badge/Telemetry-Zero%20External-111827.svg" alt="Zero External Telemetry" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" />
+</p>
+
+<p align="center">
+  <strong>Your AI. Your Models. Your Workspace.</strong><br />
+  A private, local-first Windows desktop AI workspace combining local models, BYOK cloud providers, project-scoped RAG, agents, automations, and autonomous missions.
+</p>
 
 ---
 
-## Windows Requirements
-
-- **OS:** Windows 10 (64-bit) or Windows 11 (64-bit)
-- **WebView:** Microsoft Edge WebView2 Runtime (the NSIS installer bootstraps WebView2 automatically if missing)
-- **Memory:** 8 GB RAM minimum (16 GB+ recommended for 7B–8B local models)
-- **Storage:** 2 GB+ free disk space for the application and SQLite workspace data (plus space for local GGUF / Ollama models)
+> **Alpha Release Notice:** This is the first public Alpha build of VLAWMA for volunteer testing. Core local workflows are functional and feature-locked, while incomplete modules are clearly gated as **Coming Soon**. Please export backups before testing critical data.
 
 ---
 
-## Download & Install
+## Download & Install (Windows x64)
 
-Two Windows installers are included in `installer/`:
+| Package | Format | Size | Notes |
+|---|---|---|---|
+| **[VLAWMA_0.1.0_x64-setup.exe](installer/VLAWMA_0.1.0_x64-setup.exe)** | NSIS Installer | 8.33 MiB | **Recommended** — per-user install, auto-bootstraps WebView2 if missing |
+| **[VLAWMA_0.1.0_x64_en-US.msi](installer/VLAWMA_0.1.0_x64_en-US.msi)** | Windows MSI | 12.08 MiB | Standard Windows Installer package |
 
-1. **`installer/VLAWMA_0.1.0_x64-setup.exe`** (Recommended — NSIS per-user installer)
-   - Double-click `VLAWMA_0.1.0_x64-setup.exe` and follow the setup prompts.
-   - Installs for the current Windows user without requiring system-wide elevation.
-2. **`installer/VLAWMA_0.1.0_x64_en-US.msi`** (MSI installer)
-   - Alternative Windows Installer package for standard MSI deployment.
-
-Verify file integrity before installing using `checksums.txt`:
+### Verify Checksums (`checksums.txt`)
 
 ```powershell
 Get-FileHash .\installer\VLAWMA_0.1.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\installer\VLAWMA_0.1.0_x64_en-US.msi -Algorithm SHA256
 ```
 
----
-
-## Launching & First-Use Setup
-
-1. Launch **VLAWMA** from the Start Menu or Desktop shortcut.
-2. On first launch, VLAWMA initializes a local SQLite database (WAL mode) inside your Windows AppData directory.
-3. **Local AI Runtime Setup (Required for Local Inference):**
-   - **Ollama (Recommended):** Install [Ollama for Windows](https://ollama.com), start it, and pull a model (e.g., `ollama pull llama3.1:8b`). VLAWMA automatically detects Ollama on `http://localhost:11434`.
-   - **llama.cpp (`llama-server.exe`):** Configure an external or managed `llama-server.exe` binary and `.gguf` model in **Model Hub** / **Settings → Runtime**.
-   - **Cloud Providers (Optional, Opt-In):** Add your own OpenAI, Anthropic, Gemini, or OpenAI-compatible endpoint keys in **Providers** (stored encrypted via Windows DPAPI).
+Expected SHA-256 hashes are published in [checksums.txt](checksums.txt).
 
 ---
 
-## Privacy & Alpha Limitations
+## System Requirements
 
-- **Local-First & Zero Telemetry:** VLAWMA includes **no external telemetry subsystem**. Prompts, documents, and usage analytics stay on your machine unless you explicitly configure a cloud API provider or web research.
-- **Alpha Scope:** Incomplete features (**Multimodal Studio**, **Experiment Lab**, **Custom Space**, and **Inbound Webhook Listener**) are locked as **Coming Soon** in this Alpha. See [FEATURES.md](FEATURES.md) and [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
+- **OS:** Windows 10 (64-bit) or Windows 11 (64-bit)
+- **WebView:** Microsoft Edge WebView2 Runtime (bootstrapped automatically by the NSIS installer)
+- **RAM:** 8 GB minimum (16 GB+ recommended for 7B–8B local models)
+- **Disk:** 2 GB+ free space for the app and SQLite WAL workspace (plus storage for local GGUF / Ollama models)
 
 ---
 
-## Reporting Feedback
+## Quick Start
 
-Please report bugs and usability feedback using the template in [FEEDBACK.md](FEEDBACK.md) via the public Alpha release repository:
+1. **Install & Launch:** Run `VLAWMA_0.1.0_x64-setup.exe` and open **VLAWMA** from the Start Menu or Desktop shortcut.
+2. **Connect an AI Runtime:**
+   - **Ollama (Recommended):** Install [Ollama](https://ollama.com), run `ollama pull llama3.1:8b`, and VLAWMA auto-detects it on `http://localhost:11434`.
+   - **llama.cpp:** Point VLAWMA to a local `llama-server.exe` and `.gguf` file in **Model Hub** / **Settings → Runtime**.
+   - **Cloud Providers (Opt-In):** Add OpenAI, Anthropic, Gemini, or OpenAI-compatible API keys in **Providers** (encrypted with Windows DPAPI).
+3. **Explore Core Workspaces:** Start in **Home**, **Chat**, **Projects**, **Tasks**, **Knowledge**, **Agents**, **Automations**, and **Mission Control**.
 
-- **Public Alpha Repository:** https://github.com/impreseo/vlawma-release
+---
 
+## Release Documentation
+
+| Document | Purpose |
+|---|---|
+| [RELEASE_NOTES.md](RELEASE_NOTES.md) | Highlights, architecture summary, and Alpha freeze changes |
+| [TESTER_GUIDE.md](TESTER_GUIDE.md) | Step-by-step walkthrough for volunteer Alpha testers |
+| [FEATURES.md](FEATURES.md) | Full matrix of **Ready**, **Limited**, **Coming Soon**, and **Disabled** features |
+| [KNOWN_ISSUES.md](KNOWN_ISSUES.md) | Non-blocking Alpha limitations and gated capabilities |
+| [FEEDBACK.md](FEEDBACK.md) | Bug report and usability feedback template |
+| [checksums.txt](checksums.txt) | SHA-256 verification hashes for both installers |
+
+---
+
+## Privacy & Feedback
+
+- **100% Local-First:** VLAWMA contains **no external telemetry subsystem**. All chats, SQLite WAL data, documents, and analytics stay on your machine unless you explicitly use a cloud API key or web research.
+- **Report Bugs & Feedback:** Open an issue in this repository using the template in [FEEDBACK.md](FEEDBACK.md):
+  **https://github.com/impreseo/vlawma-release/issues**
