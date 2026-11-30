@@ -27,14 +27,14 @@
 
 | Package | Format | Size | Notes |
 |---|---|---|---|
-| **[VLAWMA_0.1.0_x64-setup.exe](installer/VLAWMA_0.1.0_x64-setup.exe)** | NSIS Installer | 8.33 MiB | **Recommended** — per-user install, auto-bootstraps WebView2 if missing |
-| **[VLAWMA_0.1.0_x64_en-US.msi](installer/VLAWMA_0.1.0_x64_en-US.msi)** | Windows MSI | 12.08 MiB | Standard Windows Installer package |
+| **[Vlawma_0.1.0_x64-setup.exe](installer/Vlawma_0.1.0_x64-setup.exe)** | NSIS Installer | 8.22 MiB | **Recommended** — per-user install, auto-bootstraps WebView2 if missing |
+| **[Vlawma_0.1.0_x64_en-US.msi](installer/Vlawma_0.1.0_x64_en-US.msi)** | Windows MSI | 11.98 MiB | Standard Windows Installer package |
 
 ### Verify Checksums (`checksums.txt`)
 
 ```powershell
-Get-FileHash .\installer\VLAWMA_0.1.0_x64-setup.exe -Algorithm SHA256
-Get-FileHash .\installer\VLAWMA_0.1.0_x64_en-US.msi -Algorithm SHA256
+Get-FileHash .\installer\Vlawma_0.1.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\installer\Vlawma_0.1.0_x64_en-US.msi -Algorithm SHA256
 ```
 
 Expected SHA-256 hashes are published in [checksums.txt](checksums.txt).
