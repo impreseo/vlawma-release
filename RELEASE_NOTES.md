@@ -1,31 +1,25 @@
-# Vlawma Release Notes — `v0.1.0-alpha.5`
+# VLAWMA Windows Alpha — `v0.1.1-alpha.2` (`0.1.1`)
 
-- **Release Version:** `0.1.0-alpha.5` (`0.1.0`)
-- **Release Date:** 2026-11-30
-- **Platform:** Windows x64 (Tauri 2 + Rust + WebView2 + React 19 + SQLite WAL)
+**Product:** VLAWMA — *Your AI. Your Models. Your Workspace.*  
+**Channel:** `alpha` (Hardened Controlled Alpha Build · `UNSIGNED`)  
+**Commit:** `6895e46`  
+**Telemetry:** Zero external telemetry; local-first and offline-first.
 
----
-
-## Major Working Capabilities
-
-- **Chat:** Multi-turn streaming chat with Ollama and llama.cpp (external and Vlawma-managed); image attachment transmission; Edit/Regenerate turn consistency; Stop/Cancel mid-stream; SQLite WAL persistence.
-- **Model Hub & Downloads:** Hugging Face GGUF search, Ollama library discovery, isolated concurrent downloads with pause/resume/cancel, SHA-256 verification, and GGUF inspection.
-- **Home, Projects, Tasks & Memory:** Command Center with Quick Capture, Daily Briefing (local calendar), Focus timers, Kanban/List/Calendar task views, project containers, and persistent memory.
-- **Activity & System Monitor:** Real token usage metrics, local-calendar engagement heatmap, hardware/VRAM monitoring, and operational logs.
-- **Security & Persistence:** SQLite WAL persistence, Windows DPAPI credential storage, SSRF/redirect protection on outbound fetches, and read-only SQLite query guard.
+> **Important Notice:** This is a hardened **controlled Alpha** build (`v0.1.1-alpha.2`). Human internal Alpha testing across varied tester hardware has **not** yet been completed, and this release is **not** a Beta or production release.
 
 ---
 
-## Alpha `v0.1.0-alpha.5` Improvements
-
-- **Visible Locked Sidebar Items (`Coming Soon`):** All `Coming Soon` modules remain visible in the sidebar with a lock icon (`🔒`) and open the **Coming Soon** screen when clicked instead of being hidden.
-
-- **Focused Core-Only Alpha Lock:** Locked `Providers`, `Agents`, `Knowledge`, `Mission Control`, `Automations`, `Security Center`, `Browser & Research`, `Developer Center`, `Toolchains`, `Integrations`, `Marketplace`, `Extension Studio`, `Model Router`, `Task Center`, `Prompt Studio`, `Skills`, `Multimodal Studio`, `Experiment Lab`, and `Custom Space` behind **Coming Soon**.
-- **No Console Window Flashes:** Applied `CREATE_NO_WINDOW` across all Windows helper/probe processes.
-- **Native Desktop Polish:** Disabled default WebView2 browser right-click menu (`Back / Refresh / Save as / Print / Share`), cleaned up Chat sidebar rows & dark-mode dropdowns, updated product branding casing to **Vlawma**, and fixed NSIS Desktop/Start Menu shortcut icon binding.
+## What Changed Since `v0.1.1-alpha.1`
+1. **Security & IPC Boundary Hardening (Phase 3B):** Enforced trusted-main-window authorization across mutating Tauri IPC commands, hardened SQLite Explorer table restrictions, and tightened path/process containment.
+2. **Release Integrity & Packaging Hardening (Phase 3C / 3C.1):** Configured pre-bundle Authenticode signing hooks (`bundle.windows.signCommand`), release manifest generation and SHA-256 verification, and Python audio worker preflight diagnostics.
+3. **SQLite Reliability, Transactions & Recovery (Phase 3D):** Added `SAVEPOINT`-based transaction boundaries, `swap_and_restore_with` rollback preservation, pre-DDL future schema rejection, Migration 32 foreign-key/hot-query indexes, WAL exit checkpoints, and workspace relocation data preservation.
+4. **Runtime Reliability & Cancellation Hardening (Phase 3E):** Fixed `llama.cpp` SSE trailing-buffer flush and unexpected EOF detection, Ollama and cloud provider connection-phase cancellation racing, Windows `JobGuard` cleanup, `spawn_blocking` isolation for subprocess tools, and async listener cleanup.
+5. **Branding Cleanup:** Removed all 4MAC Studios branding, attribution, and publisher metadata across the application and installer configuration.
 
 ---
 
-## Known Limitations
+## Installation & Verification
+- **OS:** Windows 10 (64-bit) or Windows 11 (64-bit) with Edge WebView2 (bootstrapped by NSIS installer if missing).
+- **Local AI Runtimes:** Install **Ollama** (`http://127.0.0.1:11434`) or configure **llama.cpp** (`llama-server.exe` + `.gguf` weights).
+- **Unsigned Installer Warning:** `signingStatus` is `UNSIGNED` (`updaterSigned: false`). Verify SHA-256 against `SHA256SUMS.txt` before running `Vlawma_0.1.1_x64-setup.exe` or `Vlawma_0.1.1_x64_en-US.msi`.
 
-- Secondary and in-progress modules are locked as **Coming Soon** in Alpha (see [FEATURES.md](FEATURES.md) and [KNOWN_ISSUES.md](KNOWN_ISSUES.md)).
