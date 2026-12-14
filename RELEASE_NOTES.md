@@ -1,11 +1,11 @@
-# VLAWMA Windows Alpha — `v0.1.1-alpha.2` (`0.1.1`)
+﻿# VLAWMA Windows Alpha â€” `v0.1.1-alpha.3` (`0.1.1`)
 
-**Product:** VLAWMA — *Your AI. Your Models. Your Workspace.*  
-**Channel:** `alpha` (Hardened Controlled Alpha Build · `UNSIGNED`)  
+**Product:** VLAWMA â€” *Your AI. Your Models. Your Workspace.*  
+**Channel:** `alpha` (Hardened Controlled Alpha Build Â· `UNSIGNED`)  
 **Commit:** `3b29da7`  
 **Telemetry:** Zero external telemetry; local-first and offline-first.
 
-> **Important Notice:** This is a hardened **controlled Alpha** build (`v0.1.1-alpha.2`). Human internal Alpha testing across varied tester hardware has **not** yet been completed, and this release is **not** a Beta or production release.
+> **Important Notice:** This is a hardened **controlled Alpha** build (`v0.1.1-alpha.3`). Human internal Alpha testing across varied tester hardware has **not** yet been completed, and this release is **not** a Beta or production release.
 
 ---
 
@@ -22,4 +22,5 @@
 - **OS:** Windows 10 (64-bit) or Windows 11 (64-bit) with Edge WebView2 (bootstrapped by NSIS installer if missing).
 - **Local AI Runtimes:** Install **Ollama** (`http://127.0.0.1:11434`) or configure **llama.cpp** (`llama-server.exe` + `.gguf` weights).
 - **Unsigned Installer Warning:** `signingStatus` is `UNSIGNED` (`updaterSigned: false`). Verify SHA-256 against `SHA256SUMS.txt` before running `Vlawma_0.1.1_x64-setup.exe` or `Vlawma_0.1.1_x64_en-US.msi`.
+
 
