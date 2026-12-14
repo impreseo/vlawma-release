@@ -2,13 +2,13 @@
     "product":  "Vlawma",
     "version":  "0.1.1",
     "releaseChannel":  "alpha",
-    "commit":  "6895e46",
+    "commit":  "3b29da7",
     "platform":  "windows",
     "architecture":  "x86_64",
     "buildConfiguration":  "release",
     "signingStatus":  "UNSIGNED",
     "updaterSigned":  false,
-    "generatedAt":  "2026-12-12T15:57:24.1750984Z",
+    "generatedAt":  "2026-12-14T04:32:19.4926784Z",
     "artifacts":  [
                       {
                           "filename":  "Vlawma_0.1.1_x64_en-US.msi",
@@ -17,12 +17,12 @@
                           "version":  "0.1.1",
                           "releaseChannel":  "alpha",
                           "sizeBytes":  16318464,
-                          "sha256":  "111f8a80cc9adc1cf671300a301d47bbea48518810c6e46019d5ccf429588f59",
+                          "sha256":  "5bfef9499eb795f98cc06f233204ef37d3ef5e7790adbad72232854eec5d90f5",
                           "signatureStatus":  "NotSigned",
                           "signer":  null,
                           "timestamped":  false,
                           "architecture":  "x86_64",
-                          "builtAt":  "2026-12-12T15:57:24.1750984Z"
+                          "builtAt":  "2026-12-14T04:32:19.4926784Z"
                       },
                       {
                           "filename":  "Vlawma_0.1.1_x64-setup.exe",
@@ -30,13 +30,13 @@
                           "type":  "nsis",
                           "version":  "0.1.1",
                           "releaseChannel":  "alpha",
-                          "sizeBytes":  11110795,
-                          "sha256":  "e2901c1a5f33610d1deb9d3b8cef77bfee380ff281f2db4ca14828c6d5ecba25",
+                          "sizeBytes":  11110619,
+                          "sha256":  "ed1764772484e56acc2415e1498bf75fb5b4b46f1fccff4c2c102d09fa59e55f",
                           "signatureStatus":  "NotSigned",
                           "signer":  null,
                           "timestamped":  false,
                           "architecture":  "x86_64",
-                          "builtAt":  "2026-12-12T15:57:24.1750984Z"
+                          "builtAt":  "2026-12-14T04:32:19.4926784Z"
                       },
                       {
                           "filename":  "vlawma.exe",
@@ -45,12 +45,12 @@
                           "version":  "0.1.1",
                           "releaseChannel":  "alpha",
                           "sizeBytes":  50903648,
-                          "sha256":  "e9603ad47fc4417b3f1fd748302a8e112c416468bceee28c6aed3361081ec0d0",
+                          "sha256":  "b922b120b530ab1b0c4180f446cca5c8aa93af026213aaa54bd3570c23b32a99",
                           "signatureStatus":  "NotSigned",
                           "signer":  null,
                           "timestamped":  false,
                           "architecture":  "x86_64",
-                          "builtAt":  "2026-12-12T15:57:24.1750984Z"
+                          "builtAt":  "2026-12-14T04:32:19.4926784Z"
                       }
                   ]
 }

@@ -2,7 +2,7 @@
 
 **Product:** VLAWMA — *Your AI. Your Models. Your Workspace.*  
 **Channel:** `alpha` (Hardened Controlled Alpha Build · `UNSIGNED`)  
-**Commit:** `6895e46`  
+**Commit:** `3b29da7`  
 **Telemetry:** Zero external telemetry; local-first and offline-first.
 
 > **Important Notice:** This is a hardened **controlled Alpha** build (`v0.1.1-alpha.2`). Human internal Alpha testing across varied tester hardware has **not** yet been completed, and this release is **not** a Beta or production release.
