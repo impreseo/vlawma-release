@@ -2,7 +2,7 @@
   <img src="branding/tsp-bradn.png" alt="Vlawma Logo" width="120" />
 </p>
 
-<h1 align="center">Vlawma â€” Windows Alpha (<code>v0.1.1-alpha.3</code>)</h1>
+<h1 align="center">Vlawma ” Windows Alpha (<code>v0.1.1-alpha.3</code>)</h1>
 
 <p align="center">
   <a href="https://github.com/impreseo/vlawma-release/releases/tag/v0.1.1-alpha.3"><img src="https://img.shields.io/badge/Release-v0.1.1--alpha.3-FF6B2C.svg" alt="Alpha Release" /></a>
