@@ -1,3 +1,3 @@
-5bfef9499eb795f98cc06f233204ef37d3ef5e7790adbad72232854eec5d90f5  src-tauri/target/release/bundle/msi/Vlawma_0.1.1_x64_en-US.msi
-ed1764772484e56acc2415e1498bf75fb5b4b46f1fccff4c2c102d09fa59e55f  src-tauri/target/release/bundle/nsis/Vlawma_0.1.1_x64-setup.exe
-b922b120b530ab1b0c4180f446cca5c8aa93af026213aaa54bd3570c23b32a99  src-tauri/target/release/vlawma.exe
+d59ccb1024820a0fc10c6b8defad9a5f91d57e5daedd3288205248155e9ce93c  src-tauri/target/release/bundle/msi/Vlawma_0.1.1_x64_en-US.msi
+1c3d733e998837c97a5dd83cbe807e0ff93be504c4a44d1ed06bf8690d005a08  src-tauri/target/release/bundle/nsis/Vlawma_0.1.1_x64-setup.exe
+48af7c4d9ed08bacc363156a88bfeecf56c04602bd930d2333df9637a6a138a2  src-tauri/target/release/vlawma.exe
