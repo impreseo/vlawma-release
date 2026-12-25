@@ -1,24 +1,15 @@
-# VLAWMA Known Issues & Alpha Limitations (`v0.1.0-alpha.1`)
+# VLAWMA Known Issues & Prerelease Limitations (`v0.1.1`)
 
-## Critical / Blocking Issues
-- None identified at Alpha release freeze (`npm run release:validate` passed all 7 gates).
+## Release & Signing Status
+- **Unsigned Executables:** `Vlawma_0.1.1_x64-setup.exe` and `vlawma.exe` are unsigned internal prerelease builds. Windows Defender SmartScreen may show an *"Unknown publisher"* warning. Verify SHA-256 hashes before running.
+- **Unsigned Updater:** Auto-updater signing keys are not configured (`updaterSigned: false`).
+- **Pending Validation Gates:** Clean Windows 10/11 VM certification, cross-version upgrade/repair matrix testing, and a 72-hour stability soak have not yet been completed.
 
 ---
 
-## Non-Blocking Limitations
-
-### Feature-Gated (Coming Soon in Alpha)
-- **Multimodal Studio:** Locked as Coming Soon (use **Chat** image attachments for vision models).
-- **Experiment Lab:** Locked as Coming Soon (no batch evaluation runner in Alpha).
-- **Custom Space:** Locked as Coming Soon.
-- **Inbound Webhook Listener:** No HTTP webhook listener server is embedded in this standalone desktop build; `webhook` triggers are unsupported.
-
-### Functional with Known Limitations
-- **UI Localization:** `Settings → Language & Locale` updates `<html lang>` and persists across restarts, but UI strings remain English in Alpha.
-- **Companion IPC Bridge:** External device pairing / companion CLI bridge is unavailable in this standalone desktop build.
-- **In-Flight Agent Approval Across Restart:** Completed/failed agent execution history persists in SQLite and interrupted `running` records are reconciled on restart, but mid-turn interactive `pendingApproval` prompts cannot be resumed after an app restart.
-- **Developer Center Terminal:** `cd` persists within a terminal session inside the active workspace boundary, but each command still executes inside a fresh contained shell process (shell environment variables do not persist across commands).
-- **Marketplace:** Discovery-only catalog for Hugging Face GGUF models and native toolchain detection; one-click plugin installation is not included.
-- **Voice Studio:** Opt-in only; requires physical microphone hardware and compatible local/browser speech endpoints.
-- **Skills:** Local skill import and manifest parsing work; remote skill discovery depends on external endpoint availability.
-
+## Packaging & Runtime Limitations
+- **Standalone `vlawma.exe`:** Requires `WebView2Loader.dll` in the same folder. Always prefer `Vlawma_0.1.1_x64-setup.exe` for installation.
+- **Local AI Runtime Required:** VLAWMA does not bundle model weights. Install [Ollama](https://ollama.com) or configure a local `llama-server.exe` + `.gguf` file for local inference.
+- **Code Studio:** Intentionally withdrawn from the `v0.1.1` user-facing build.
+- **Voice Features:** Require compatible local microphone hardware and speech endpoints.
+- **Localization:** UI strings remain English in `v0.1.1`.

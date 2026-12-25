@@ -1,63 +1,33 @@
-# VLAWMA Alpha Tester Guide (`v0.1.0-alpha.1`)
+# VLAWMA `v0.1.1` — Tester Guide
 
-Thank you for testing VLAWMA Alpha. Please focus testing on the **Ready** and **Limited** workflows below. Features marked **Coming Soon** are intentionally locked and do not need testing.
-
----
-
-## 1. Installation & First Launch
-
-1. Run `installer/VLAWMA_0.1.0_x64-setup.exe` (or `VLAWMA_0.1.0_x64_en-US.msi`).
-2. Launch **VLAWMA** and verify the main window opens cleanly with the **ALPHA** badge in the sidebar.
-3. Toggle between **Obsidian Dark** and **Pearl Light** themes in the topbar or **Settings → Appearance** and resize the window to confirm clean layout behavior.
+Thank you for testing the **VLAWMA `v0.1.1`** Windows internal prerelease. Please focus on the core workflows below and report issues via [impreseo/vlawma-release/issues](https://github.com/impreseo/vlawma-release/issues).
 
 ---
 
-## 2. Model & Runtime Setup
+## 1. Download & Verify
 
-1. Ensure **Ollama** is running locally (e.g., `ollama pull llama3.1:8b`) or configure a `llama-server.exe` binary + GGUF model in **Model Hub**.
-2. Open **Model Hub** and confirm your installed models appear.
-3. Optional: Test downloading a small GGUF model and verify **Downloads** shows progress, pause/resume, cancel, and SHA-256 verification.
-
----
-
-## 3. Chat Testing
-
-1. Open **Chat** (`Ctrl+N` for a new conversation) and select an installed model.
-2. Send a prompt and verify streaming output, token/speed metrics, and **Stop** mid-stream cancellation.
-3. Test **Edit** and **Regenerate** on a previous message.
-4. Restart VLAWMA and confirm your conversation history and active model persist.
+1. Download **`Vlawma_0.1.1_x64-setup.exe`** from the [v0.1.1 GitHub Release](https://github.com/impreseo/vlawma-release/releases/tag/v0.1.1).
+2. Verify SHA-256 in PowerShell:
+   ```powershell
+   Get-FileHash .\Vlawma_0.1.1_x64-setup.exe -Algorithm SHA256
+   ```
+   Expected: `2FE1FCC5259AD24FD8EE6712AE0AD67FC5400B6A1B8EC60C21B44A656CB27862`
+3. Install VLAWMA and confirm both the Desktop and Start Menu shortcuts target `%LOCALAPPDATA%\Vlawma\vlawma.exe`.
 
 ---
 
-## 4. Knowledge & Document Grounding
+## 2. Core Workflow Checks
 
-1. Open **Knowledge** and import a `.txt`, `.md`, `.pdf`, or `.docx` file.
-2. Link the document to a **Project** or ground a **Chat** conversation on it.
-3. Ask a question about the document and verify relevant context/citations are used.
-4. Delete a document and verify it no longer influences new answers.
-
----
-
-## 5. Projects, Tasks & Home
-
-1. Use **Home → Quick Capture** to create a task and a note; verify they appear in **Tasks** and **Knowledge**.
-2. Create a **Project**, assign tasks, and check **Tasks** Board/List/Calendar views.
-3. Check the **Daily Briefing** card on **Home** for accurate task counts.
+1. **Startup & Themes:** Launch VLAWMA, toggle between **Obsidian Dark** and **Pearl Light** in **Settings**, restart the app, and confirm the theme persists.
+2. **Models & Runtime:** Confirm **Ollama** (`http://127.0.0.1:11434`) or a local `llama.cpp` endpoint is detected in **Models**.
+3. **Home (Quick Ask):** Submit a prompt from **Home** and verify it opens the conversation and streams a response.
+4. **Chat:** Test multi-turn streaming, **Stop** cancellation, **Edit/Regenerate**, right-click **Copy / Paste / Paste as plain text**, and persistence across restart.
+5. **Projects:** Create a project, link a conversation, restart VLAWMA, and verify data persists.
+6. **Activity & System Monitor:** Verify real CPU/memory telemetry renders without errors.
+7. **Uninstall Safety:** Verify uninstalling VLAWMA leaves `%APPDATA%\vlawma\data\vlawma.sqlite` intact.
 
 ---
 
-## 6. Agents, Automations & Missions
+## 3. Reporting Issues
 
-- **Agents:** Open **Agents**, run a task on an agent, and verify tool approval prompts and execution logs.
-- **Automations:** Open **Automations**, run one of the built-in workflows manually, or test a schedule/folder-watch trigger. *(Note: Webhook triggers are not available in Alpha.)*
-- **Mission Control:** Create a mission from a template, run it, test **Pause/Resume** or **Cancel**, and verify checkpoint recovery.
-
----
-
-## 7. Reporting Bugs
-
-When you encounter an issue:
-1. Note the exact steps to reproduce, expected behavior, and actual behavior.
-2. Check **Settings → Diagnostics** or **System Monitor → Logs** for relevant error messages (no secrets are logged).
-3. Submit your report using the template in [FEEDBACK.md](FEEDBACK.md) at https://github.com/impreseo/vlawma-release.
-
+Use the template in [FEEDBACK.md](FEEDBACK.md) and include your Windows version, RAM/GPU, AI runtime/model, and steps to reproduce. Never attach private API keys or personal database files.

@@ -1,49 +1,30 @@
-# Vlawma Alpha Feature Matrix (`v0.1.0-alpha.5`)
+# VLAWMA Feature Overview (`v0.1.1` Windows Prerelease)
 
-Only verified, real-time, core workspaces are unlocked in Alpha (`src/services/modules/registry.ts`). Locked **Coming Soon** modules remain visible in the sidebar with a lock icon (`🔒`) and open the Coming Soon screen when clicked.
-
----
-
-## Unlocked in Alpha (READY — Core Real-Time)
-
-- **Home:** Command Center, Quick Capture, Daily Briefing, Focus Sessions, Global Search.
-- **Chat:** Multi-turn streaming (Ollama, llama.cpp), image attachments, Edit/Regenerate, Stop/Cancel, SQLite persistence.
-- **Projects:** Project containers, linked chats, and scoped memory.
-- **Tasks:** Task CRUD, priorities, due dates, Board / List / Calendar views.
-- **Model Hub:** Installed model management, Hugging Face GGUF search, Ollama library discovery, GGUF inspection, runtime controls.
-- **Downloads:** Concurrent download queue, pause/resume/cancel, SHA-256 verification.
-- **Memory:** Persistent facts, scopes, usage logs, privacy controls.
-- **Activity:** Token usage analytics, local-calendar engagement heatmap, event timeline, benchmarks.
-- **System Monitor:** Real host CPU, RAM, GPU, storage, and operational logs.
-- **Notifications:** Workspace alerts and event history.
-- **Settings:** Appearance (Obsidian Dark / Pearl Light), runtime endpoints, module visibility, backup/export, shortcuts.
+VLAWMA `v0.1.1` focuses on a streamlined, local-first desktop AI workspace built around the core verified modules below.
 
 ---
 
-## Disabled by Default (Opt-In Limited)
+## Core Workspaces Included in `v0.1.1`
 
-- **Voice Studio:** Disabled by default; opt-in only for users with physical microphone hardware and speech endpoints.
+- **Home:** Time-aware greeting, live runtime availability status, Quick Ask prompt composer, recent conversations, and workspace shortcuts.
+- **Chat:** Multi-turn streaming with local models (Ollama, llama.cpp), attachments, knowledge/citations, edit & regenerate, stop/cancel, draft persistence, and SQLite WAL history.
+- **Projects:** Project containers for organizing linked conversations and context.
+- **Models:** Local model discovery, installed model management, and runtime configuration.
+- **Activity:** Token usage metrics, activity overview, and local event history.
+- **System Monitor:** Live host CPU, memory, GPU, storage telemetry, and operational logs.
+- **Settings:** Obsidian Dark and Pearl Light themes, runtime endpoints, data backup/export, and diagnostics.
 
 ---
 
-## Locked (Coming Soon in Alpha)
+## Native Windows Capabilities
 
-- **Providers**
-- **Agents**
-- **Knowledge**
-- **Mission Control**
-- **Automations**
-- **Security Center**
-- **Browser & Research**
-- **Developer Center**
-- **Toolchains**
-- **Integrations & Inbound Webhook Listener**
-- **Marketplace**
-- **Extension Studio**
-- **Model Router**
-- **Task Center**
-- **Prompt Studio**
-- **Skills**
-- **Multimodal Studio**
-- **Experiment Lab**
-- **Custom Space**
+- **Native Clipboard:** User-initiated copy, cut, paste, and paste-as-plain-text without browser clipboard permission prompts.
+- **Custom Context Menus:** Consistent VLAWMA right-click menus replacing browser-native menus inside editable controls.
+- **Local Persistence:** SQLite database in WAL mode (`%APPDATA%\vlawma\data\vlawma.sqlite`) preserved across uninstall and upgrades.
+
+---
+
+## Withdrawn / Deferred in `v0.1.1`
+
+- **Code Studio:** Withdrawn from the `v0.1.1` user-facing build to prioritize core desktop stability.
+- **Signed Auto-Updater:** Disabled/unsigned until signing keys are provisioned.

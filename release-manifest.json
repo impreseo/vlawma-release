@@ -1,56 +1,41 @@
 {
-    "product":  "Vlawma",
-    "version":  "0.1.1",
-    "releaseChannel":  "alpha",
-    "commit":  "d548ed3",
-    "platform":  "windows",
-    "architecture":  "x86_64",
-    "buildConfiguration":  "release",
-    "signingStatus":  "UNSIGNED",
-    "updaterSigned":  false,
-    "generatedAt":  "2026-12-21T16:52:48.2706066Z",
-    "artifacts":  [
-                      {
-                          "filename":  "Vlawma_0.1.1_x64_en-US.msi",
-                          "relativePath":  "src-tauri/target/release/bundle/msi/Vlawma_0.1.1_x64_en-US.msi",
-                          "type":  "msi",
-                          "version":  "0.1.1",
-                          "releaseChannel":  "alpha",
-                          "sizeBytes":  16846848,
-                          "sha256":  "d59ccb1024820a0fc10c6b8defad9a5f91d57e5daedd3288205248155e9ce93c",
-                          "signatureStatus":  "NotSigned",
-                          "signer":  null,
-                          "timestamped":  false,
-                          "architecture":  "x86_64",
-                          "builtAt":  "2026-12-21T16:52:48.2706066Z"
-                      },
-                      {
-                          "filename":  "Vlawma_0.1.1_x64-setup.exe",
-                          "relativePath":  "src-tauri/target/release/bundle/nsis/Vlawma_0.1.1_x64-setup.exe",
-                          "type":  "nsis",
-                          "version":  "0.1.1",
-                          "releaseChannel":  "alpha",
-                          "sizeBytes":  11569572,
-                          "sha256":  "1c3d733e998837c97a5dd83cbe807e0ff93be504c4a44d1ed06bf8690d005a08",
-                          "signatureStatus":  "NotSigned",
-                          "signer":  null,
-                          "timestamped":  false,
-                          "architecture":  "x86_64",
-                          "builtAt":  "2026-12-21T16:52:48.2706066Z"
-                      },
-                      {
-                          "filename":  "vlawma.exe",
-                          "relativePath":  "src-tauri/target/release/vlawma.exe",
-                          "type":  "executable",
-                          "version":  "0.1.1",
-                          "releaseChannel":  "alpha",
-                          "sizeBytes":  51722754,
-                          "sha256":  "48af7c4d9ed08bacc363156a88bfeecf56c04602bd930d2333df9637a6a138a2",
-                          "signatureStatus":  "NotSigned",
-                          "signer":  null,
-                          "timestamped":  false,
-                          "architecture":  "x86_64",
-                          "builtAt":  "2026-12-21T16:52:48.2706066Z"
-                      }
-                  ]
+  "product": "Vlawma",
+  "version": "0.1.1",
+  "releaseChannel": "alpha",
+  "commit": "b40601f",
+  "ciRunId": "51731916587",
+  "platform": "windows",
+  "architecture": "x86_64",
+  "buildConfiguration": "release",
+  "signingStatus": "UNSIGNED",
+  "updaterSigned": false,
+  "generatedAt": "2026-12-25T05:39:27.0562557Z",
+  "artifacts": [
+    {
+      "filename": "Vlawma_0.1.1_x64-setup.exe",
+      "type": "nsis",
+      "version": "0.1.1",
+      "releaseChannel": "alpha",
+      "sizeBytes": 8470679,
+      "sha256": "2fe1fcc5259ad24fd8ee6712ae0ad67fc5400b6a1b8ec60c21b44a656cb27862",
+      "signatureStatus": "NotSigned",
+      "signer": null,
+      "timestamped": false,
+      "architecture": "x86_64",
+      "builtAt": "2026-12-25T05:39:27.0562557Z"
+    },
+    {
+      "filename": "vlawma.exe",
+      "type": "executable",
+      "version": "0.1.1",
+      "releaseChannel": "alpha",
+      "sizeBytes": 34651648,
+      "sha256": "5c83e65806bfa4c1f0bde99551e2f56ca2dc62b1541e9d7f6f2808ce9fd61a4e",
+      "signatureStatus": "NotSigned",
+      "signer": null,
+      "timestamped": false,
+      "architecture": "x86_64",
+      "builtAt": "2026-12-25T05:39:27.0562557Z"
+    }
+  ]
 }
